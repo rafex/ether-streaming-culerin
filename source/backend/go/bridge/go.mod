@@ -3,7 +3,7 @@ module github.com/rafex/ether-streaming-culerin/source/backend/go/bridge
 go 1.27
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/pion/interceptor v0.1.51
 	github.com/pion/rtcp v1.2.20
 	github.com/pion/rtp v1.10.6
